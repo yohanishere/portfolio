@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Widia Maulana Pratama - Fullstack Developer Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      background: #121212;
+      color: #e0e0e0;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+    }
+    header {
+      max-width: 900px;
+      width: 100%;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    header h1 {
+      font-weight: 700;
+      font-size: 2.8rem;
+      margin-bottom: 0;
+      color: #00bfa6;
+    }
+    header p {
+      font-weight: 500;
+      font-size: 1.1rem;
+      color: #bbb;
+      margin-top: 6px;
+    }
+    nav {
+      margin-top: 20px;
+    }
+    nav a {
+      color: #00bfa6;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 6px 12px;
+      border: 2px solid transparent;
+      border-radius: 5px;
+      transition: all 0.3s ease;
+    }
+    nav a:hover,
+    nav a:focus {
+      background: #00bfa6;
+      color: #121212;
+      border-color: #00bfa6;
+      outline: none;
+    }
+    main {
+      max-width: 900px;
+      width: 100%;
+    }
+    section {
+      margin-bottom: 50px;
+    }
+    h2 {
+      font-weight: 700;
+      font-size: 1.8rem;
+      border-bottom: 2px solid #00bfa6;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+    ul.skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    ul.skills-list li {
+      background: #1f1f1f;
+      padding: 12px 20px;
+      border-radius: 30px;
+      font-weight: 600;
+      font-size: 1rem;
+      box-shadow: 0 2px 6px rgba(0,191,166,0.3);
+      transition: background 0.3s ease;
+      cursor: default;
+    }
+    ul.skills-list li:hover {
+      background: #00bfa6;
+      color: #121212;
+      box-shadow: 0 4px 12px rgba(0,191,166,0.6);
+    }
+    ul.project-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+      gap: 20px;
+    }
+    ul.project-list li {
+      background: #1f1f1f;
+      border-radius: 8px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.7);
+      padding: 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    ul.project-list li:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(0,191,166,0.8);
+    }
+    ul.project-list a {
+      color: #00bfa6;
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-decoration: none;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+    ul.project-list a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: auto;
+      padding-top: 20px;
+      font-size: 0.9rem;
+      color: #555;
+      text-align: center;
+      width: 100%;
+      max-width: 900px;
+      border-top: 1px solid #333;
+    }
+    @media (max-width: 600px) {
+      nav a {
+        margin: 0 8px;
+        font-size: 0.9rem;
+        padding: 5px 10px;
+      }
+      header h1 {
+        font-size: 2rem;
+      }
+      h2 {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Widia Maulana Pratama</h1>
+  <p>Fullstack Developer | WordPress Developer | Focused on English-language projects</p>
+  <nav>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+  <main>
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>JavaScript</li>
+        <li>jQuery</li>
+        <li>Firebase</li>
+        <li>Odoo</li>
+        <li>Flutter</li>
+        <li>Laravel (Learning)</li>
+        <li>11ty</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <ul class="project-list">
+        <li>
+          <a href="https://www.mygoodsmith.com/" target="_blank" rel="noopener noreferrer">Goodsmith</a>
+          <p>A Houston-based home services platform offering handyman, plumbing, electrical, and maintenance services through a user-friendly app.</p>
+        </li>
+        <li>
+          <a href="https://houmuse.org/" target="_blank" rel="noopener noreferrer">Houston Museum District</a>
+          <p>A cultural hub showcasing Houston's museums and cultural institutions, providing visitors with information on exhibitions, events, and programs.</p>
+        </li>
+        <li>
+          <a href="https://www.dkarc.com/" target="_blank" rel="noopener noreferrer">DKARC</a>
+          <p>A design and architecture firm specializing in innovative and sustainable building solutions.</p>
+        </li>
+        <li>
+          <a href="https://www.mpc.id/id/" target="_blank" rel="noopener noreferrer">MPC</a>
+          <p>An Indonesian company providing comprehensive project management and construction services.</p>
+        </li>
+        <li>
+          <a href="https://tinyboxwoods.com/" target="_blank" rel="noopener noreferrer">Tiny Boxwoods</a>
+          <p>A boutique restaurant offering a cozy dining experience with a focus on quality food and service.</p>
+        </li>
+        <li>
+          <a href="https://tinysmilkandcookies.com/" target="_blank" rel="noopener noreferrer">Tiny’s Milk & Cookies</a>
+          <p>A dessert shop specializing in milk and cookies, providing a sweet treat for all ages.</p>
+        </li>
+        <li>
+          <a href="https://houseofhope-ybhm.com/" target="_blank" rel="noopener noreferrer">House of Hope YBHM</a>
+          <p>A non-profit organization dedicated to providing support and resources for individuals in need.</p>
+        </li>
+        <li>
+          <a href="https://credencehtx.com/" target="_blank" rel="noopener noreferrer">Credence HTX</a>
+          <p>A Houston-based company offering financial services and consulting.</p>
+        </li>
+        <li>
+          <a href="https://newsmatch.inn.org/" target="_blank" rel="noopener noreferrer">NewsMatch</a>
+          <p>A campaign supporting nonprofit news organizations through matching donations.</p>
+        </li>
+        <li>
+          <a href="https://socialbulldog.com/" target="_blank" rel="noopener noreferrer">Social Bulldog</a>
+          <p>A digital marketing agency specializing in social media strategies and content creation.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:tama.wmp@gmail.com" style="color:#00bfa6;">tama.wmp@gmail.com</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/widia-maulana-pratama-211066286/" target="_blank" rel="noopener noreferrer" style="color:#00bfa6;">linkedin.com/in/widia-maulana-pratama-211066286/</a></p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Widia Maulana Pratama
+  </footer>
+</body>
+</html>
